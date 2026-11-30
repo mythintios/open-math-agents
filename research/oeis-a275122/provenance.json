@@ -1,0 +1,15 @@
+{
+  "problem": "oeis-a275122",
+  "source": "https://oeis.org/A275122",
+  "statement_pr": "https://github.com/lefttosolve2/open-math-agents/pull/161301",
+  "statement_pr_state_at_retrieval": "open",
+  "statement_head_sha": "33ec841855dd4aac5c57cc00958e758473655637",
+  "statement_head_repository": "agi2029/open-math-agents",
+  "statement_head_branch": "oma/oeis-a275122",
+  "statement_file": "statements/oeis-a275122.lean",
+  "statement_blob_sha": "0fcf241dcfd96750b3831dc50fd530d71a7945b2",
+  "counterexample_parameter": 2,
+  "counterexample_layer": 3,
+  "independently_computed_odd_cells": 25,
+  "independently_computed_row_counts": [4, 4, 2, 5, 2, 4, 4]
+}

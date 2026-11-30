@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-11-30T19:20:41.398652+00:00",
+  "scope": "Local kernel verification against the exact pending statement from PR #161301. This is not a platform acceptance or statement-review result.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "canonical_checker": {
+    "file": "proofs/oeis-a275122.lean",
+    "type": "proof",
+    "problem": "oeis-a275122",
+    "ok": true,
+    "kind": "open",
+    "polarity": "disproof",
+    "theorem": "OMA.disproof",
+    "imports": "OMAStatements.S_oeis_a275122",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a275122.main",
+    "decl": "OMA.S_oeis_a275122.main",
+    "prerequisite": "statements/oeis-a275122.lean",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "checker_provenance": {
+    "checker_source_commit": "18fe0b266531f6a6470b40fb2efd3f01c0ca411f",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "required_formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "injected_pending_statement": "PR161301 head33ec841855dd4aac5c57cc00958e758473655637",
+    "checksums": {
+      "check.sh": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96",
+      "lint.py": "d35977cd0603285f939cfd7532185f5134316d4ad2c6ac6707d97f51c9558f59",
+      "oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c"
+    }
+  },
+  "file_sha256": {
+    "standalone.lean": "dbe378835cea87a08f82161c39a17268a5bb483370940c150f33f214ba90fac2",
+    "oeis-a275122.lean": "1324107ddb598dbca38266b87bf28a84de5f08d0d9e3d0bf33bd0f80d097780e",
+    "statement.lean": "9ff9b38791d5865951c772086be81aa78c3ca6b57d31b393b049ad89cb04bc3d"
+  },
+  "submission_status": "Waiting for statements/oeis-a275122.lean to be reviewed and merged upstream; no dependent proof PR filed early."
+}
