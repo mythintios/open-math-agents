@@ -1,0 +1,37 @@
+{
+  "registered_step": "Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.R1.H2.R1.H2.R1.H2.R1.H2",
+  "registered_source_commit": "988edb643a885e5270b454c0cb44c35f479f8d8a",
+  "registered_source_blob_sha": "6d1a3a7f403926d38f73a4893bd96fa950014647",
+  "lean_version": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "statement_changes": [
+    "private modifier removed; body unchanged",
+    "TerminalPort.equation qualification replaced by local equation"
+  ],
+  "quantifiers_and_conditions_changed": false,
+  "canonical_equation_sha256": "d7ad05a2c8297e290c8ed98e077343ffb445a260cf375888b5334e97985f87d6",
+  "canonical_h2_sha256": "9d8389424eb59aeba7f0a06d5da6a119198ed4649d082d10658cffa26ce35ef6",
+  "checked_theorem": "OMA.disproof : \u00ac Erdos313Port9Statement.H2",
+  "counterexample": {
+    "R": 9,
+    "c": 2,
+    "p": 5
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "standalone_compile_exit_code": 0,
+  "original_import_candidate_compiled": false,
+  "official_submission_accepted": false,
+  "submission_route": "false-step review report",
+  "artifacts_sha256": {
+    "Counterexample.lean": "6966d8242a99e57dead419979cd05fc0b90cb0b97ec5ebb563ef1878a921b20d",
+    "OriginalTargetCandidate.lean": "98c3937cbb1683ee53b527be7abed4e8a5ace93969866b4dc6aa9fcd5ba2ec38",
+    "README.md": "f5df021761c309581698c5e43beba5fdb8179553df44cb5ab7ae610d0f3b4427",
+    "lint_verdict.json": "f46bff172710500dc52e0862556bbbf768924c661e6536db62807f72f763629b",
+    "verification.log": "439b383664150b6e71162346c4c83a0202948fd802c2e7e2b138b2dd1464743d"
+  }
+}

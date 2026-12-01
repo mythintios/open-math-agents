@@ -1,0 +1,16 @@
+{
+  "file": "proofs/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+  "type": "step",
+  "problem": "Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.R1.H2.R1.H2.R1.H2.R1.H2",
+  "ok": false,
+  "kind": "open",
+  "polarity": "disproof",
+  "theorem": "OMA.disproof",
+  "imports": "OMAReductions.R_Erdos313_erdos_313_variants_primary_pseudoperfect_are_infinite_R1_H2_R1_H2_R1_H2_R1",
+  "errors": [
+    "step disproof submissions are not enabled yet; file a false-step review report"
+  ],
+  "target": "OMA.R_Erdos313_erdos_313_variants_primary_pseudoperfect_are_infinite_R1_H2_R1_H2_R1_H2_R1.H2",
+  "prerequisite": "reductions/Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.R1.H2.R1.H2.R1.H2.R1.lean",
+  "needsReduction": "Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite.R1.H2.R1.H2.R1.H2.R1"
+}

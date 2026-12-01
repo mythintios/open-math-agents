@@ -1,0 +1,12 @@
+'Erdos313Port9.port9_computation' depends on axioms: [propext]
+'Erdos313Port9.no_five_prime_port_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos313Port9Adapter.no_fin5_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos313Port9Premises.real_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos313Port9Premises.local_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{
+  "exit_code": 0,
+  "seconds": 81.71858089000034,
+  "peak_child_rss_kib": 5771820
+}
